@@ -1,0 +1,14 @@
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\projecti.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\projecti.AssemblyInfoInputs.cache
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\projecti.AssemblyInfo.cs
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\projecti.csproj.CoreCompileInputs.cache
+C:\Users\mikei\RiderProjects\projecti\projecti\bin\Debug\net8.0\projecti.exe
+C:\Users\mikei\RiderProjects\projecti\projecti\bin\Debug\net8.0\projecti.deps.json
+C:\Users\mikei\RiderProjects\projecti\projecti\bin\Debug\net8.0\projecti.runtimeconfig.json
+C:\Users\mikei\RiderProjects\projecti\projecti\bin\Debug\net8.0\projecti.dll
+C:\Users\mikei\RiderProjects\projecti\projecti\bin\Debug\net8.0\projecti.pdb
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\projecti.dll
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\refint\projecti.dll
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\projecti.pdb
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\projecti.genruntimeconfig.cache
+C:\Users\mikei\RiderProjects\projecti\projecti\obj\Debug\net8.0\ref\projecti.dll
